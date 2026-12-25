@@ -20,6 +20,7 @@ B.Tech CSE (AI & ML) student from **Dehradun, Uttarakhand, India**, focused on b
 - **[SMS-Spam-Detection-ML](https://github.com/krishnapal3007/SMS-Spam-Detection-ML)** — SpamShield AI: Explainable SMS & phishing detection using TF-IDF, Multinomial Naive Bayes, and a Flask web studio.
 - **[Customer-Churn-Prediction](https://github.com/krishnapal3007/Customer-Churn-Prediction)** — ChurnGuard AI: Customer churn risk prediction & retention playbook using Logistic Regression and Flask.
 - **[Movie-Genre-Classification-NLP](https://github.com/krishnapal3007/Movie-Genre-Classification-NLP)** — CineGenre AI: Multi-class movie plot genre classification (27 genres) using TF-IDF, Logistic Regression, and Flask.
+- **[Dog-vs-Cat-Classification](https://github.com/krishnapal3007/Dog-vs-Cat-Classification)** — PetVision AI: Cats vs Dogs image classification using LinearSVC and an interactive Flask web studio.
 - **[Credit-risk-prediction](https://github.com/krishnapal3007/Credit-risk-prediction)** — Credit risk prediction using Random Forest, threshold optimization, and Streamlit.
 
 ---
